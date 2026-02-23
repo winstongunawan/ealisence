@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>License</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: monospace;
+            white-space: pre;
+            background: #fff;
+            color: #000;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>471026720 | Valetax</body>
+</html>
